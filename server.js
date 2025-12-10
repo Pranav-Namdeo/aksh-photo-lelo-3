@@ -233,6 +233,6 @@ app.post('/api/verify-face', async (req, res) => {
 
 app.listen(PORT, '0.0.0.0', () => {
     console.log(`Server running at http://localhost:${PORT}`);
-    console.log(`Also accessible at http://192.168.1.9:${PORT}`);
+    console.log(`Also accessible at http://192.168.1.5:${PORT}`);
     console.log(`Open http://localhost:${PORT}/imagecapture.html in your browser`);
 });
